@@ -1,35 +1,35 @@
 # Tiago Brachini
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-tvobrachini.github.io-4a6053?style=for-the-badge)](https://tvobrachini.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-tvobrachini-blue?style=for-the-badge)](https://linkedin.com/in/tvobrachini)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-tvobrachini-blue?style=for-the-badge)](https://www.linkedin.com/in/tvobrachini)
 
-## Global IT Audit Specialist
+## Global IT Audit Specialist · Agentic Auditor
 
-IT internal auditor with 10+ years across a Big 4 firm (PwC) and three publicly listed fintechs (Nubank, MercadoLibre, StoneCo), specialized in IT general controls (ITGC), IT application controls (ITAC), Sarbanes-Oxley (SOX/ICFR), technology risk, SDLC governance, cloud security (AWS, GCP) and cybersecurity audit. In my own time I build open-source tools that apply data and AI to audit work.
+IT internal auditor since 2015, across a Big 4 firm (PwC) and three publicly listed fintechs (Nubank, Mercado Livre, Stone). I audit IT general and application controls (ITGC/ITAC), SOX/ICFR, technology risk and cybersecurity controls on AWS and GCP — including Pix and Open Finance controls in Brazil. In my own time I build open-source audit tools that apply data and AI to audit work, with a human approving every step.
 
-Based in Brazil (UTC-3), seeking remote roles worldwide.
+Based in Bragança Paulista, São Paulo, Brazil (UTC-3). Native Portuguese, fluent English. Selective about next steps, with working-hours overlap across the Americas and Europe.
 
-> The projects below are personal projects built on my own time. They are not affiliated with, sponsored by or endorsed by any current or past employer.
+> The projects below are personal open-source projects, built on my own time. They are not affiliated with, sponsored by or endorsed by any current or past employer.
 
 ---
 
 ## Open-source projects
 
-- **[GRC Audit Swarm](https://github.com/tvobrachini/grc-audit-swarm)** — Research prototype that drafts an IT audit across Planning, Fieldwork and Reporting, with 13 deterministic audit-methodology checks, a cross-model QA review, and human approval gates between phases. Collects read-only AWS evidence, stores it in a SHA-256 evidence vault, and exports OSCAL 1.2.1 Assessment Results.
-- **[SCF Auto-Crosswalker](https://github.com/tvobrachini/scf-auto-crosswalker)** — Suggests Secure Controls Framework (SCF) control IDs for IT policies, AWS Security Hub findings and audit scopes, for human review, and checks a control list against frameworks such as SOC 2 per requirement (gap analysis, no language model). CSV and OSCAL export.
+- **[GRC Audit Swarm](https://github.com/tvobrachini/grc-audit-swarm)** — Human-gated IT audit workflow research prototype. LLM agents draft the RACM, working papers and OSCAL 1.2.1 report from read-only AWS evidence; 13 deterministic audit-methodology checks, a cross-model QA review and a named human approver gate every phase, and each action lands in a hash-chained trail. Runs in `DEMO_MODE` with no API keys. No real-model evaluation results are published yet.
+- **[SCF Auto-Crosswalker](https://github.com/tvobrachini/scf-auto-crosswalker)** — Suggests Secure Controls Framework (SCF) control IDs for IT policies, AWS Security Hub findings and audit scopes, for human review, plus deterministic gap analysis against frameworks such as SOC 2. Retrieval shortlist contains a published-mapping control in 62% of 221 cases (keyword search: 46%; chance: 23%) — a retrieval ceiling, not an accuracy claim. CSV and OSCAL export.
 
 ---
 
-## Skills
+## Expertise
 
-- **Audit & GRC:** IT general and application controls (ITGC/ITAC), SOX/ICFR, coordination and consolidation of SOX 404 internal-controls testing across multinational component teams (PwC), SOX 404 component audit including system-implementation controls testing before, during and after go-live (PwC), COSO, COBIT, ITIL, PCAOB and IIA standards, third-party risk management (TPRM) audits, SOC 1 and SOC 2 attestation (preparer and reviewer), SOC 2 and ISAE report review, ISO 27001, NIST CSF, PCI DSS, Secure Controls Framework (SCF) for control mapping and audit planning, SEC reporting (Form 20-F, 10-K), GDPR/LGPD, Brazilian rules (CMN Res. 4893, Res. BCB 85 for payment institutions), Pix (instant payments) and Open Finance (open banking) control audits, BCP/DR
-- **Audit tools:** Perinity GRC, ServiceNow GRC, in-house Jira-based audit management; SAP and Oracle audit programs; reporting with Google and AWS tools and Power BI
-- **Cloud & security:** AWS, GCP, IAM, SDLC/DevSecOps, vulnerability management (audit)
-- **Automation & data:** SQL, Python (Pandas), Scala, Databricks, BigQuery, ACL, Alteryx, LLM-based tooling, Docker, GitHub Actions
+- **Audit & GRC:** IT audit, internal audit, ITGC, ITAC, SOX/ICFR, technology risk, cybersecurity audit, TPRM, SOC 1, SOC 2, ISO 27001, PCI DSS, NIST CSF, Secure Controls Framework (SCF), OSCAL, Pix, Open Finance
+- **Cloud & security:** AWS, GCP, IAM audit, SDLC governance, DevSecOps controls, vulnerability management audit
+- **Automation & data:** Python, SQL, Scala, Databricks, BigQuery, audit automation, LLM agents with human-in-the-loop review, Docker, GitHub Actions
+
+Frameworks above are audit scope and testing references, not personal certifications.
 
 ---
 
 ## More
 
-👉 **[Portfolio and CV](https://tvobrachini.github.io)**
-* [Summary](https://tvobrachini.github.io/#executive-summary) • [Professional Experience](https://tvobrachini.github.io/#professional-experience) • [Open-Source Projects](https://tvobrachini.github.io/#strategic-projects) • [Skills](https://tvobrachini.github.io/#capabilities) • [Education](https://tvobrachini.github.io/#credentials)
+**[Portfolio and CV](https://tvobrachini.github.io)** · **[LinkedIn](https://www.linkedin.com/in/tvobrachini)**
