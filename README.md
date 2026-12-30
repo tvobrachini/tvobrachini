@@ -5,7 +5,7 @@
 
 ## Global IT Audit Specialist · Agentic Auditor
 
-IT internal auditor since 2015, across a Big 4 firm (PwC) and three publicly listed fintechs (Nubank, Mercado Livre, Stone). I audit IT general and application controls (ITGC/ITAC), SOX/ICFR, technology risk and cybersecurity controls on AWS and GCP — including Pix and Open Finance controls in Brazil. In my own time I build open-source audit tools that apply data and AI to audit work, with a human approving every step.
+IT internal auditor since 2015, across a Big 4 firm (PwC) and three publicly listed fintechs (Nubank, Mercado Livre, Stone). I audit IT general and application controls (ITGC/ITAC), SOX/ICFR, technology risk and cybersecurity controls on AWS and GCP — including Pix and Open Finance controls in Brazil. In my own time I build open-source audit tools that apply data and AI to audit work, built for human review of the AI output.
 
 Based in Bragança Paulista, São Paulo, Brazil (UTC-3). Native Portuguese, fluent English. Selective about next steps, with working-hours overlap across the Americas and Europe.
 
